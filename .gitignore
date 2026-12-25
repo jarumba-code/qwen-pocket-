@@ -43,3 +43,7 @@ lint/
 
 # Outputs
 out/
+
+# Generated diagnostic logs
+build_log.txt
+*.log
