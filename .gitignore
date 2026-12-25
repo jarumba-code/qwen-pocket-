@@ -43,3 +43,6 @@ lint/
 
 # Outputs
 out/
+
+# Local diagnostic output
+build_log.txt
