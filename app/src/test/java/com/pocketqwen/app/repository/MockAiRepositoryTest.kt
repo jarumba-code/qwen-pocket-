@@ -17,7 +17,7 @@ class MockAiRepositoryTest {
     @Test
     fun responseIsClearlyMarkedAsMock() = runBlocking {
         val emissions = mutableListOf<String>()
-        repository.generateResponse("hello").collect { emissions += it }
+        repository.generateResponse(listOf(ChatMessage(id = "test-user-message", text = "hello", isUser = true))).collect { emissions += it }
         assertTrue(emissions.any { it.startsWith("[Mock response]") })
         assertTrue(emissions.any { it.startsWith("[End of placeholder") })
     }
