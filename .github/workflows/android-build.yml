@@ -8,6 +8,7 @@ on:
   push:
     branches:
       - main
+      - fix/android-test-and-documentation
       - fix/ui-stabilization-v1
       - feat/chat-sidebar-native-inference
       - perf/arm-inference-diagnostics
